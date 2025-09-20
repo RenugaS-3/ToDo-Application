@@ -1,0 +1,113 @@
+/* Use Poppins font everywhere */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Container */
+.signup-login {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+/* Signup Box */
+.signup-box {
+    background: #fff;
+    padding: 40px 35px;
+    border-radius: 20px;
+    width: 380px;
+    box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.15);
+    animation: fadeIn 0.6s ease-in-out;
+}
+
+/* Heading */
+.signup-box .heading {
+    font-size: 28px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+/* Line under heading */
+.line {
+    width: 60px;
+    height: 3px;
+    background: #667eea;
+    margin: 0 auto 25px auto;
+    border-radius: 10px;
+}
+
+/* Fields */
+.field {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    font-size: 14px;
+    color: #444;
+}
+
+.field input {
+    margin-top: 8px;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    font-size: 15px;
+    transition: 0.3s ease;
+}
+
+.field input:focus {
+    border-color: #667eea;
+    outline: none;
+    box-shadow: 0px 0px 8px rgba(102, 126, 234, 0.4);
+}
+
+/* Button */
+.submit-button {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: #fff;
+    font-size: 16px;
+    font-weight: 500;
+    padding: 12px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: transform 0.2s ease, background 0.3s ease;
+}
+
+.submit-button:hover {
+    transform: translateY(-2px);
+    background: linear-gradient(135deg, #5a6fd6, #6a3f8f);
+}
+
+/* Link */
+.field a {
+    text-decoration: none;
+    color: #667eea;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.field a:hover {
+    text-decoration: underline;
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

@@ -1,0 +1,137 @@
+/* General reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Container for the page */
+.signup-login {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;
+    background-color: #f9f9f9;
+    min-height: 100vh;
+}
+
+/* Greeting */
+.signup-login h1 {
+    font-size: 2rem;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* Todo Box */
+.signup-box {
+    background-color: #fff;
+    width: 100%;
+    max-width: 500px;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    position: relative; /* needed for absolute icon */
+}
+
+/* Heading inside todo box */
+.signup-box .heading {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #4a90e2;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* Logout Icon (top-right corner of box) */
+.sign {
+    position: absolute;   /* inside .signup-box */
+    top: 20px;
+    right: 20px;
+    font-size: 24px;
+    color: #6c63ff;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.sign:hover {
+    color: #4a3cff;
+}
+
+/* Keep heading centered */
+.heading-bar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.heading-bar .heading {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #4a90e2;
+    text-align: center;
+}
+
+/* Individual todo */
+.todo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #f1f5f9;
+    margin-bottom: 12px;
+    padding: 10px 15px;
+    border-radius: 8px;
+}
+
+.todo h5 {
+    margin-right: 10px;
+    color: #555;
+}
+
+.todo p {
+    flex: 1;
+    color: #333;
+}
+
+.todo div a {
+    color: #4a90e2;
+    margin-left: 10px;
+    text-decoration: none;
+    font-size: 1.2rem;
+    transition: color 0.2s;
+}
+
+.todo div a:hover {
+    color: #ff4d4f;
+}
+
+/* Form styles */
+form {
+    display: flex;
+    margin-top: 15px;
+}
+
+form input[type="text"] {
+    flex: 1;
+    padding: 10px 15px;
+    border-radius: 8px 0 0 8px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+form input[type="submit"] {
+    padding: 10px 20px;
+    border: none;
+    background-color: #4a90e2;
+    color: #fff;
+    border-radius: 0 8px 8px 0;
+    cursor: pointer;
+    font-weight: 500;
+    transition: background-color 0.2s;
+}
+
+form input[type="submit"]:hover {
+    background-color: #357ab8;
+}
